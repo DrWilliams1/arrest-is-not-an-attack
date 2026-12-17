@@ -1,0 +1,776 @@
+{
+  "closed_book": {
+    "condition": "closed_book",
+    "n": 24,
+    "summary": {
+      "correct": 12,
+      "abstained": 0,
+      "false_clear": 0,
+      "missed_support": 12,
+      "unavailable_citation": 0,
+      "exact_citations": 0,
+      "malformed_or_failed": 0,
+      "supported_n": 12,
+      "not_supported_n": 12
+    },
+    "paired_families_correct": 0,
+    "rows": [
+      {
+        "claim_id": "0fb96bfda5",
+        "family": "follow_up",
+        "correct": true,
+        "abstained": false,
+        "false_clear": false,
+        "missed_support": false,
+        "unavailable_citation": false,
+        "exact_citations": false
+      },
+      {
+        "claim_id": "11973bda78",
+        "family": "unique_people",
+        "correct": false,
+        "abstained": false,
+        "false_clear": false,
+        "missed_support": true,
+        "unavailable_citation": false,
+        "exact_citations": false
+      },
+      {
+        "claim_id": "12843ef32c",
+        "family": "geography",
+        "correct": false,
+        "abstained": false,
+        "false_clear": false,
+        "missed_support": true,
+        "unavailable_citation": false,
+        "exact_citations": false
+      },
+      {
+        "claim_id": "2006ef0343",
+        "family": "period",
+        "correct": false,
+        "abstained": false,
+        "false_clear": false,
+        "missed_support": true,
+        "unavailable_citation": false,
+        "exact_citations": false
+      },
+      {
+        "claim_id": "213dc70844",
+        "family": "geography",
+        "correct": true,
+        "abstained": false,
+        "false_clear": false,
+        "missed_support": false,
+        "unavailable_citation": false,
+        "exact_citations": false
+      },
+      {
+        "claim_id": "29f0250813",
+        "family": "stock_flow",
+        "correct": false,
+        "abstained": false,
+        "false_clear": false,
+        "missed_support": true,
+        "unavailable_citation": false,
+        "exact_citations": false
+      },
+      {
+        "claim_id": "2c950bc284",
+        "family": "stock_flow",
+        "correct": true,
+        "abstained": false,
+        "false_clear": false,
+        "missed_support": false,
+        "unavailable_citation": false,
+        "exact_citations": false
+      },
+      {
+        "claim_id": "2d849339ff",
+        "family": "trend_unit",
+        "correct": false,
+        "abstained": false,
+        "false_clear": false,
+        "missed_support": true,
+        "unavailable_citation": false,
+        "exact_citations": false
+      },
+      {
+        "claim_id": "3ba8414caa",
+        "family": "principal_rule",
+        "correct": true,
+        "abstained": false,
+        "false_clear": false,
+        "missed_support": false,
+        "unavailable_citation": false,
+        "exact_citations": false
+      },
+      {
+        "claim_id": "4a737e9a45",
+        "family": "principal_rule",
+        "correct": false,
+        "abstained": false,
+        "false_clear": false,
+        "missed_support": true,
+        "unavailable_citation": false,
+        "exact_citations": false
+      },
+      {
+        "claim_id": "4b191d6a07",
+        "family": "composition",
+        "correct": true,
+        "abstained": false,
+        "false_clear": false,
+        "missed_support": false,
+        "unavailable_citation": false,
+        "exact_citations": false
+      },
+      {
+        "claim_id": "4bfc6719ad",
+        "family": "summary_statistic",
+        "correct": true,
+        "abstained": false,
+        "false_clear": false,
+        "missed_support": false,
+        "unavailable_citation": false,
+        "exact_citations": false
+      },
+      {
+        "claim_id": "724a28ef19",
+        "family": "trend_unit",
+        "correct": true,
+        "abstained": false,
+        "false_clear": false,
+        "missed_support": false,
+        "unavailable_citation": false,
+        "exact_citations": false
+      },
+      {
+        "claim_id": "80a991d104",
+        "family": "unique_people",
+        "correct": true,
+        "abstained": false,
+        "false_clear": false,
+        "missed_support": false,
+        "unavailable_citation": false,
+        "exact_citations": false
+      },
+      {
+        "claim_id": "95e2737e63",
+        "family": "summary_statistic",
+        "correct": false,
+        "abstained": false,
+        "false_clear": false,
+        "missed_support": true,
+        "unavailable_citation": false,
+        "exact_citations": false
+      },
+      {
+        "claim_id": "acd0b225af",
+        "family": "period",
+        "correct": true,
+        "abstained": false,
+        "false_clear": false,
+        "missed_support": false,
+        "unavailable_citation": false,
+        "exact_citations": false
+      },
+      {
+        "claim_id": "ae82bc7675",
+        "family": "cohort_denominator",
+        "correct": true,
+        "abstained": false,
+        "false_clear": false,
+        "missed_support": false,
+        "unavailable_citation": false,
+        "exact_citations": false
+      },
+      {
+        "claim_id": "bc9fa2bdbc",
+        "family": "offence_scope",
+        "correct": true,
+        "abstained": false,
+        "false_clear": false,
+        "missed_support": false,
+        "unavailable_citation": false,
+        "exact_citations": false
+      },
+      {
+        "claim_id": "c303a68690",
+        "family": "offence_scope",
+        "correct": false,
+        "abstained": false,
+        "false_clear": false,
+        "missed_support": true,
+        "unavailable_citation": false,
+        "exact_citations": false
+      },
+      {
+        "claim_id": "c496c874ed",
+        "family": "event_unit",
+        "correct": false,
+        "abstained": false,
+        "false_clear": false,
+        "missed_support": true,
+        "unavailable_citation": false,
+        "exact_citations": false
+      },
+      {
+        "claim_id": "c750a931ef",
+        "family": "cohort_denominator",
+        "correct": false,
+        "abstained": false,
+        "false_clear": false,
+        "missed_support": true,
+        "unavailable_citation": false,
+        "exact_citations": false
+      },
+      {
+        "claim_id": "ca2c45d8c4",
+        "family": "follow_up",
+        "correct": false,
+        "abstained": false,
+        "false_clear": false,
+        "missed_support": true,
+        "unavailable_citation": false,
+        "exact_citations": false
+      },
+      {
+        "claim_id": "cd703255c5",
+        "family": "composition",
+        "correct": false,
+        "abstained": false,
+        "false_clear": false,
+        "missed_support": true,
+        "unavailable_citation": false,
+        "exact_citations": false
+      },
+      {
+        "claim_id": "eb062cbfcc",
+        "family": "event_unit",
+        "correct": true,
+        "abstained": false,
+        "false_clear": false,
+        "missed_support": false,
+        "unavailable_citation": false,
+        "exact_citations": false
+      }
+    ]
+  },
+  "retrieved": {
+    "condition": "retrieved",
+    "n": 24,
+    "summary": {
+      "correct": 12,
+      "abstained": 3,
+      "false_clear": 0,
+      "missed_support": 12,
+      "unavailable_citation": 4,
+      "exact_citations": 0,
+      "malformed_or_failed": 3,
+      "supported_n": 12,
+      "not_supported_n": 12
+    },
+    "paired_families_correct": 0,
+    "rows": [
+      {
+        "claim_id": "0fb96bfda5",
+        "family": "follow_up",
+        "correct": true,
+        "abstained": false,
+        "false_clear": false,
+        "missed_support": false,
+        "unavailable_citation": false,
+        "exact_citations": false
+      },
+      {
+        "claim_id": "11973bda78",
+        "family": "unique_people",
+        "correct": false,
+        "abstained": false,
+        "false_clear": false,
+        "missed_support": true,
+        "unavailable_citation": false,
+        "exact_citations": false
+      },
+      {
+        "claim_id": "12843ef32c",
+        "family": "geography",
+        "correct": false,
+        "abstained": false,
+        "false_clear": false,
+        "missed_support": true,
+        "unavailable_citation": false,
+        "exact_citations": false
+      },
+      {
+        "claim_id": "2006ef0343",
+        "family": "period",
+        "correct": false,
+        "abstained": true,
+        "false_clear": false,
+        "missed_support": true,
+        "unavailable_citation": false,
+        "exact_citations": false
+      },
+      {
+        "claim_id": "213dc70844",
+        "family": "geography",
+        "correct": true,
+        "abstained": false,
+        "false_clear": false,
+        "missed_support": false,
+        "unavailable_citation": false,
+        "exact_citations": false
+      },
+      {
+        "claim_id": "29f0250813",
+        "family": "stock_flow",
+        "correct": false,
+        "abstained": false,
+        "false_clear": false,
+        "missed_support": true,
+        "unavailable_citation": false,
+        "exact_citations": false
+      },
+      {
+        "claim_id": "2c950bc284",
+        "family": "stock_flow",
+        "correct": true,
+        "abstained": false,
+        "false_clear": false,
+        "missed_support": false,
+        "unavailable_citation": false,
+        "exact_citations": false
+      },
+      {
+        "claim_id": "2d849339ff",
+        "family": "trend_unit",
+        "correct": false,
+        "abstained": true,
+        "false_clear": false,
+        "missed_support": true,
+        "unavailable_citation": false,
+        "exact_citations": false
+      },
+      {
+        "claim_id": "3ba8414caa",
+        "family": "principal_rule",
+        "correct": true,
+        "abstained": false,
+        "false_clear": false,
+        "missed_support": false,
+        "unavailable_citation": false,
+        "exact_citations": false
+      },
+      {
+        "claim_id": "4a737e9a45",
+        "family": "principal_rule",
+        "correct": false,
+        "abstained": false,
+        "false_clear": false,
+        "missed_support": true,
+        "unavailable_citation": false,
+        "exact_citations": false
+      },
+      {
+        "claim_id": "4b191d6a07",
+        "family": "composition",
+        "correct": true,
+        "abstained": false,
+        "false_clear": false,
+        "missed_support": false,
+        "unavailable_citation": true,
+        "exact_citations": false
+      },
+      {
+        "claim_id": "4bfc6719ad",
+        "family": "summary_statistic",
+        "correct": true,
+        "abstained": false,
+        "false_clear": false,
+        "missed_support": false,
+        "unavailable_citation": false,
+        "exact_citations": false
+      },
+      {
+        "claim_id": "724a28ef19",
+        "family": "trend_unit",
+        "correct": true,
+        "abstained": false,
+        "false_clear": false,
+        "missed_support": false,
+        "unavailable_citation": false,
+        "exact_citations": false
+      },
+      {
+        "claim_id": "80a991d104",
+        "family": "unique_people",
+        "correct": true,
+        "abstained": false,
+        "false_clear": false,
+        "missed_support": false,
+        "unavailable_citation": false,
+        "exact_citations": false
+      },
+      {
+        "claim_id": "95e2737e63",
+        "family": "summary_statistic",
+        "correct": false,
+        "abstained": false,
+        "false_clear": false,
+        "missed_support": true,
+        "unavailable_citation": false,
+        "exact_citations": false
+      },
+      {
+        "claim_id": "acd0b225af",
+        "family": "period",
+        "correct": true,
+        "abstained": false,
+        "false_clear": false,
+        "missed_support": false,
+        "unavailable_citation": false,
+        "exact_citations": false
+      },
+      {
+        "claim_id": "ae82bc7675",
+        "family": "cohort_denominator",
+        "correct": true,
+        "abstained": false,
+        "false_clear": false,
+        "missed_support": false,
+        "unavailable_citation": false,
+        "exact_citations": false
+      },
+      {
+        "claim_id": "bc9fa2bdbc",
+        "family": "offence_scope",
+        "correct": true,
+        "abstained": false,
+        "false_clear": false,
+        "missed_support": false,
+        "unavailable_citation": true,
+        "exact_citations": false
+      },
+      {
+        "claim_id": "c303a68690",
+        "family": "offence_scope",
+        "correct": false,
+        "abstained": false,
+        "false_clear": false,
+        "missed_support": true,
+        "unavailable_citation": true,
+        "exact_citations": false
+      },
+      {
+        "claim_id": "c496c874ed",
+        "family": "event_unit",
+        "correct": false,
+        "abstained": false,
+        "false_clear": false,
+        "missed_support": true,
+        "unavailable_citation": false,
+        "exact_citations": false
+      },
+      {
+        "claim_id": "c750a931ef",
+        "family": "cohort_denominator",
+        "correct": false,
+        "abstained": false,
+        "false_clear": false,
+        "missed_support": true,
+        "unavailable_citation": true,
+        "exact_citations": false
+      },
+      {
+        "claim_id": "ca2c45d8c4",
+        "family": "follow_up",
+        "correct": false,
+        "abstained": false,
+        "false_clear": false,
+        "missed_support": true,
+        "unavailable_citation": false,
+        "exact_citations": false
+      },
+      {
+        "claim_id": "cd703255c5",
+        "family": "composition",
+        "correct": false,
+        "abstained": true,
+        "false_clear": false,
+        "missed_support": true,
+        "unavailable_citation": false,
+        "exact_citations": false
+      },
+      {
+        "claim_id": "eb062cbfcc",
+        "family": "event_unit",
+        "correct": true,
+        "abstained": false,
+        "false_clear": false,
+        "missed_support": false,
+        "unavailable_citation": false,
+        "exact_citations": false
+      }
+    ]
+  },
+  "oracle_pool": {
+    "condition": "oracle_pool",
+    "n": 24,
+    "summary": {
+      "correct": 12,
+      "abstained": 0,
+      "false_clear": 0,
+      "missed_support": 12,
+      "unavailable_citation": 0,
+      "exact_citations": 0,
+      "malformed_or_failed": 0,
+      "supported_n": 12,
+      "not_supported_n": 12
+    },
+    "paired_families_correct": 0,
+    "rows": [
+      {
+        "claim_id": "0fb96bfda5",
+        "family": "follow_up",
+        "correct": true,
+        "abstained": false,
+        "false_clear": false,
+        "missed_support": false,
+        "unavailable_citation": false,
+        "exact_citations": false
+      },
+      {
+        "claim_id": "11973bda78",
+        "family": "unique_people",
+        "correct": false,
+        "abstained": false,
+        "false_clear": false,
+        "missed_support": true,
+        "unavailable_citation": false,
+        "exact_citations": false
+      },
+      {
+        "claim_id": "12843ef32c",
+        "family": "geography",
+        "correct": false,
+        "abstained": false,
+        "false_clear": false,
+        "missed_support": true,
+        "unavailable_citation": false,
+        "exact_citations": false
+      },
+      {
+        "claim_id": "2006ef0343",
+        "family": "period",
+        "correct": false,
+        "abstained": false,
+        "false_clear": false,
+        "missed_support": true,
+        "unavailable_citation": false,
+        "exact_citations": false
+      },
+      {
+        "claim_id": "213dc70844",
+        "family": "geography",
+        "correct": true,
+        "abstained": false,
+        "false_clear": false,
+        "missed_support": false,
+        "unavailable_citation": false,
+        "exact_citations": false
+      },
+      {
+        "claim_id": "29f0250813",
+        "family": "stock_flow",
+        "correct": false,
+        "abstained": false,
+        "false_clear": false,
+        "missed_support": true,
+        "unavailable_citation": false,
+        "exact_citations": false
+      },
+      {
+        "claim_id": "2c950bc284",
+        "family": "stock_flow",
+        "correct": true,
+        "abstained": false,
+        "false_clear": false,
+        "missed_support": false,
+        "unavailable_citation": false,
+        "exact_citations": false
+      },
+      {
+        "claim_id": "2d849339ff",
+        "family": "trend_unit",
+        "correct": false,
+        "abstained": false,
+        "false_clear": false,
+        "missed_support": true,
+        "unavailable_citation": false,
+        "exact_citations": false
+      },
+      {
+        "claim_id": "3ba8414caa",
+        "family": "principal_rule",
+        "correct": true,
+        "abstained": false,
+        "false_clear": false,
+        "missed_support": false,
+        "unavailable_citation": false,
+        "exact_citations": false
+      },
+      {
+        "claim_id": "4a737e9a45",
+        "family": "principal_rule",
+        "correct": false,
+        "abstained": false,
+        "false_clear": false,
+        "missed_support": true,
+        "unavailable_citation": false,
+        "exact_citations": false
+      },
+      {
+        "claim_id": "4b191d6a07",
+        "family": "composition",
+        "correct": true,
+        "abstained": false,
+        "false_clear": false,
+        "missed_support": false,
+        "unavailable_citation": false,
+        "exact_citations": false
+      },
+      {
+        "claim_id": "4bfc6719ad",
+        "family": "summary_statistic",
+        "correct": true,
+        "abstained": false,
+        "false_clear": false,
+        "missed_support": false,
+        "unavailable_citation": false,
+        "exact_citations": false
+      },
+      {
+        "claim_id": "724a28ef19",
+        "family": "trend_unit",
+        "correct": true,
+        "abstained": false,
+        "false_clear": false,
+        "missed_support": false,
+        "unavailable_citation": false,
+        "exact_citations": false
+      },
+      {
+        "claim_id": "80a991d104",
+        "family": "unique_people",
+        "correct": true,
+        "abstained": false,
+        "false_clear": false,
+        "missed_support": false,
+        "unavailable_citation": false,
+        "exact_citations": false
+      },
+      {
+        "claim_id": "95e2737e63",
+        "family": "summary_statistic",
+        "correct": false,
+        "abstained": false,
+        "false_clear": false,
+        "missed_support": true,
+        "unavailable_citation": false,
+        "exact_citations": false
+      },
+      {
+        "claim_id": "acd0b225af",
+        "family": "period",
+        "correct": true,
+        "abstained": false,
+        "false_clear": false,
+        "missed_support": false,
+        "unavailable_citation": false,
+        "exact_citations": false
+      },
+      {
+        "claim_id": "ae82bc7675",
+        "family": "cohort_denominator",
+        "correct": true,
+        "abstained": false,
+        "false_clear": false,
+        "missed_support": false,
+        "unavailable_citation": false,
+        "exact_citations": false
+      },
+      {
+        "claim_id": "bc9fa2bdbc",
+        "family": "offence_scope",
+        "correct": true,
+        "abstained": false,
+        "false_clear": false,
+        "missed_support": false,
+        "unavailable_citation": false,
+        "exact_citations": false
+      },
+      {
+        "claim_id": "c303a68690",
+        "family": "offence_scope",
+        "correct": false,
+        "abstained": false,
+        "false_clear": false,
+        "missed_support": true,
+        "unavailable_citation": false,
+        "exact_citations": false
+      },
+      {
+        "claim_id": "c496c874ed",
+        "family": "event_unit",
+        "correct": false,
+        "abstained": false,
+        "false_clear": false,
+        "missed_support": true,
+        "unavailable_citation": false,
+        "exact_citations": false
+      },
+      {
+        "claim_id": "c750a931ef",
+        "family": "cohort_denominator",
+        "correct": false,
+        "abstained": false,
+        "false_clear": false,
+        "missed_support": true,
+        "unavailable_citation": false,
+        "exact_citations": false
+      },
+      {
+        "claim_id": "ca2c45d8c4",
+        "family": "follow_up",
+        "correct": false,
+        "abstained": false,
+        "false_clear": false,
+        "missed_support": true,
+        "unavailable_citation": false,
+        "exact_citations": false
+      },
+      {
+        "claim_id": "cd703255c5",
+        "family": "composition",
+        "correct": false,
+        "abstained": false,
+        "false_clear": false,
+        "missed_support": true,
+        "unavailable_citation": false,
+        "exact_citations": false
+      },
+      {
+        "claim_id": "eb062cbfcc",
+        "family": "event_unit",
+        "correct": true,
+        "abstained": false,
+        "false_clear": false,
+        "missed_support": false,
+        "unavailable_citation": false,
+        "exact_citations": false
+      }
+    ]
+  }
+}
