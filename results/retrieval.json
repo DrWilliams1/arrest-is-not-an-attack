@@ -1,0 +1,1090 @@
+{
+  "summary": {
+    "overlap": {
+      "n": 24,
+      "families": 12,
+      "complete_at_1": 18,
+      "complete_at_3": 20,
+      "paired_families_complete_at_3": 8
+    },
+    "overlap_masked": {
+      "n": 24,
+      "families": 12,
+      "complete_at_1": 13,
+      "complete_at_3": 19,
+      "paired_families_complete_at_3": 8
+    },
+    "tfidf": {
+      "n": 24,
+      "families": 12,
+      "complete_at_1": 19,
+      "complete_at_3": 22,
+      "paired_families_complete_at_3": 10
+    },
+    "tfidf_masked": {
+      "n": 24,
+      "families": 12,
+      "complete_at_1": 14,
+      "complete_at_3": 20,
+      "paired_families_complete_at_3": 8
+    }
+  },
+  "rows": [
+    {
+      "claim_id": "0fb96bfda5",
+      "family": "follow_up",
+      "method": "overlap",
+      "all_evidence_rank": 4,
+      "top_3": [
+        "D",
+        "K",
+        "L"
+      ]
+    },
+    {
+      "claim_id": "11973bda78",
+      "family": "unique_people",
+      "method": "overlap",
+      "all_evidence_rank": 1,
+      "top_3": [
+        "H",
+        "L",
+        "D"
+      ]
+    },
+    {
+      "claim_id": "12843ef32c",
+      "family": "geography",
+      "method": "overlap",
+      "all_evidence_rank": 1,
+      "top_3": [
+        "E",
+        "F",
+        "L"
+      ]
+    },
+    {
+      "claim_id": "2006ef0343",
+      "family": "period",
+      "method": "overlap",
+      "all_evidence_rank": 4,
+      "top_3": [
+        "F",
+        "A",
+        "D"
+      ]
+    },
+    {
+      "claim_id": "213dc70844",
+      "family": "geography",
+      "method": "overlap",
+      "all_evidence_rank": 1,
+      "top_3": [
+        "E",
+        "A",
+        "F"
+      ]
+    },
+    {
+      "claim_id": "29f0250813",
+      "family": "stock_flow",
+      "method": "overlap",
+      "all_evidence_rank": 1,
+      "top_3": [
+        "G",
+        "B",
+        "D"
+      ]
+    },
+    {
+      "claim_id": "2c950bc284",
+      "family": "stock_flow",
+      "method": "overlap",
+      "all_evidence_rank": 4,
+      "top_3": [
+        "E",
+        "A",
+        "F"
+      ]
+    },
+    {
+      "claim_id": "2d849339ff",
+      "family": "trend_unit",
+      "method": "overlap",
+      "all_evidence_rank": 1,
+      "top_3": [
+        "A",
+        "F",
+        "E"
+      ]
+    },
+    {
+      "claim_id": "3ba8414caa",
+      "family": "principal_rule",
+      "method": "overlap",
+      "all_evidence_rank": 1,
+      "top_3": [
+        "I",
+        "D",
+        "F"
+      ]
+    },
+    {
+      "claim_id": "4a737e9a45",
+      "family": "principal_rule",
+      "method": "overlap",
+      "all_evidence_rank": 1,
+      "top_3": [
+        "I",
+        "F",
+        "E"
+      ]
+    },
+    {
+      "claim_id": "4b191d6a07",
+      "family": "composition",
+      "method": "overlap",
+      "all_evidence_rank": 1,
+      "top_3": [
+        "B",
+        "K",
+        "L"
+      ]
+    },
+    {
+      "claim_id": "4bfc6719ad",
+      "family": "summary_statistic",
+      "method": "overlap",
+      "all_evidence_rank": 1,
+      "top_3": [
+        "K",
+        "F",
+        "H"
+      ]
+    },
+    {
+      "claim_id": "724a28ef19",
+      "family": "trend_unit",
+      "method": "overlap",
+      "all_evidence_rank": 1,
+      "top_3": [
+        "A",
+        "F",
+        "B"
+      ]
+    },
+    {
+      "claim_id": "80a991d104",
+      "family": "unique_people",
+      "method": "overlap",
+      "all_evidence_rank": 1,
+      "top_3": [
+        "H",
+        "D",
+        "A"
+      ]
+    },
+    {
+      "claim_id": "95e2737e63",
+      "family": "summary_statistic",
+      "method": "overlap",
+      "all_evidence_rank": 1,
+      "top_3": [
+        "K",
+        "H",
+        "F"
+      ]
+    },
+    {
+      "claim_id": "acd0b225af",
+      "family": "period",
+      "method": "overlap",
+      "all_evidence_rank": 3,
+      "top_3": [
+        "A",
+        "F",
+        "E"
+      ]
+    },
+    {
+      "claim_id": "ae82bc7675",
+      "family": "cohort_denominator",
+      "method": "overlap",
+      "all_evidence_rank": 2,
+      "top_3": [
+        "A",
+        "E",
+        "C"
+      ]
+    },
+    {
+      "claim_id": "bc9fa2bdbc",
+      "family": "offence_scope",
+      "method": "overlap",
+      "all_evidence_rank": 1,
+      "top_3": [
+        "D",
+        "C",
+        "A"
+      ]
+    },
+    {
+      "claim_id": "c303a68690",
+      "family": "offence_scope",
+      "method": "overlap",
+      "all_evidence_rank": 1,
+      "top_3": [
+        "D",
+        "F",
+        "E"
+      ]
+    },
+    {
+      "claim_id": "c496c874ed",
+      "family": "event_unit",
+      "method": "overlap",
+      "all_evidence_rank": 1,
+      "top_3": [
+        "A",
+        "E",
+        "D"
+      ]
+    },
+    {
+      "claim_id": "c750a931ef",
+      "family": "cohort_denominator",
+      "method": "overlap",
+      "all_evidence_rank": 4,
+      "top_3": [
+        "E",
+        "B",
+        "L"
+      ]
+    },
+    {
+      "claim_id": "ca2c45d8c4",
+      "family": "follow_up",
+      "method": "overlap",
+      "all_evidence_rank": 1,
+      "top_3": [
+        "C",
+        "D",
+        "B"
+      ]
+    },
+    {
+      "claim_id": "cd703255c5",
+      "family": "composition",
+      "method": "overlap",
+      "all_evidence_rank": 1,
+      "top_3": [
+        "B",
+        "L",
+        "A"
+      ]
+    },
+    {
+      "claim_id": "eb062cbfcc",
+      "family": "event_unit",
+      "method": "overlap",
+      "all_evidence_rank": 1,
+      "top_3": [
+        "A",
+        "E",
+        "B"
+      ]
+    },
+    {
+      "claim_id": "0fb96bfda5",
+      "family": "follow_up",
+      "method": "overlap_masked",
+      "all_evidence_rank": 7,
+      "top_3": [
+        "K",
+        "L",
+        "D"
+      ]
+    },
+    {
+      "claim_id": "11973bda78",
+      "family": "unique_people",
+      "method": "overlap_masked",
+      "all_evidence_rank": 1,
+      "top_3": [
+        "H",
+        "L",
+        "D"
+      ]
+    },
+    {
+      "claim_id": "12843ef32c",
+      "family": "geography",
+      "method": "overlap_masked",
+      "all_evidence_rank": 2,
+      "top_3": [
+        "F",
+        "E",
+        "B"
+      ]
+    },
+    {
+      "claim_id": "2006ef0343",
+      "family": "period",
+      "method": "overlap_masked",
+      "all_evidence_rank": 4,
+      "top_3": [
+        "A",
+        "D",
+        "F"
+      ]
+    },
+    {
+      "claim_id": "213dc70844",
+      "family": "geography",
+      "method": "overlap_masked",
+      "all_evidence_rank": 3,
+      "top_3": [
+        "A",
+        "F",
+        "E"
+      ]
+    },
+    {
+      "claim_id": "29f0250813",
+      "family": "stock_flow",
+      "method": "overlap_masked",
+      "all_evidence_rank": 1,
+      "top_3": [
+        "G",
+        "B",
+        "F"
+      ]
+    },
+    {
+      "claim_id": "2c950bc284",
+      "family": "stock_flow",
+      "method": "overlap_masked",
+      "all_evidence_rank": 7,
+      "top_3": [
+        "F",
+        "E",
+        "B"
+      ]
+    },
+    {
+      "claim_id": "2d849339ff",
+      "family": "trend_unit",
+      "method": "overlap_masked",
+      "all_evidence_rank": 3,
+      "top_3": [
+        "F",
+        "E",
+        "A"
+      ]
+    },
+    {
+      "claim_id": "3ba8414caa",
+      "family": "principal_rule",
+      "method": "overlap_masked",
+      "all_evidence_rank": 1,
+      "top_3": [
+        "I",
+        "D",
+        "F"
+      ]
+    },
+    {
+      "claim_id": "4a737e9a45",
+      "family": "principal_rule",
+      "method": "overlap_masked",
+      "all_evidence_rank": 1,
+      "top_3": [
+        "I",
+        "F",
+        "E"
+      ]
+    },
+    {
+      "claim_id": "4b191d6a07",
+      "family": "composition",
+      "method": "overlap_masked",
+      "all_evidence_rank": 2,
+      "top_3": [
+        "K",
+        "B",
+        "A"
+      ]
+    },
+    {
+      "claim_id": "4bfc6719ad",
+      "family": "summary_statistic",
+      "method": "overlap_masked",
+      "all_evidence_rank": 1,
+      "top_3": [
+        "K",
+        "F",
+        "E"
+      ]
+    },
+    {
+      "claim_id": "724a28ef19",
+      "family": "trend_unit",
+      "method": "overlap_masked",
+      "all_evidence_rank": 3,
+      "top_3": [
+        "F",
+        "B",
+        "A"
+      ]
+    },
+    {
+      "claim_id": "80a991d104",
+      "family": "unique_people",
+      "method": "overlap_masked",
+      "all_evidence_rank": 1,
+      "top_3": [
+        "H",
+        "D",
+        "A"
+      ]
+    },
+    {
+      "claim_id": "95e2737e63",
+      "family": "summary_statistic",
+      "method": "overlap_masked",
+      "all_evidence_rank": 1,
+      "top_3": [
+        "K",
+        "F",
+        "H"
+      ]
+    },
+    {
+      "claim_id": "acd0b225af",
+      "family": "period",
+      "method": "overlap_masked",
+      "all_evidence_rank": 4,
+      "top_3": [
+        "A",
+        "D",
+        "F"
+      ]
+    },
+    {
+      "claim_id": "ae82bc7675",
+      "family": "cohort_denominator",
+      "method": "overlap_masked",
+      "all_evidence_rank": 2,
+      "top_3": [
+        "A",
+        "E",
+        "C"
+      ]
+    },
+    {
+      "claim_id": "bc9fa2bdbc",
+      "family": "offence_scope",
+      "method": "overlap_masked",
+      "all_evidence_rank": 1,
+      "top_3": [
+        "D",
+        "C",
+        "A"
+      ]
+    },
+    {
+      "claim_id": "c303a68690",
+      "family": "offence_scope",
+      "method": "overlap_masked",
+      "all_evidence_rank": 1,
+      "top_3": [
+        "D",
+        "F",
+        "E"
+      ]
+    },
+    {
+      "claim_id": "c496c874ed",
+      "family": "event_unit",
+      "method": "overlap_masked",
+      "all_evidence_rank": 1,
+      "top_3": [
+        "A",
+        "D",
+        "F"
+      ]
+    },
+    {
+      "claim_id": "c750a931ef",
+      "family": "cohort_denominator",
+      "method": "overlap_masked",
+      "all_evidence_rank": 6,
+      "top_3": [
+        "E",
+        "B",
+        "L"
+      ]
+    },
+    {
+      "claim_id": "ca2c45d8c4",
+      "family": "follow_up",
+      "method": "overlap_masked",
+      "all_evidence_rank": 1,
+      "top_3": [
+        "C",
+        "D",
+        "B"
+      ]
+    },
+    {
+      "claim_id": "cd703255c5",
+      "family": "composition",
+      "method": "overlap_masked",
+      "all_evidence_rank": 1,
+      "top_3": [
+        "B",
+        "L",
+        "K"
+      ]
+    },
+    {
+      "claim_id": "eb062cbfcc",
+      "family": "event_unit",
+      "method": "overlap_masked",
+      "all_evidence_rank": 1,
+      "top_3": [
+        "A",
+        "F",
+        "E"
+      ]
+    },
+    {
+      "claim_id": "0fb96bfda5",
+      "family": "follow_up",
+      "method": "tfidf",
+      "all_evidence_rank": 5,
+      "top_3": [
+        "L",
+        "D",
+        "K"
+      ]
+    },
+    {
+      "claim_id": "11973bda78",
+      "family": "unique_people",
+      "method": "tfidf",
+      "all_evidence_rank": 1,
+      "top_3": [
+        "H",
+        "L",
+        "I"
+      ]
+    },
+    {
+      "claim_id": "12843ef32c",
+      "family": "geography",
+      "method": "tfidf",
+      "all_evidence_rank": 1,
+      "top_3": [
+        "E",
+        "F",
+        "L"
+      ]
+    },
+    {
+      "claim_id": "2006ef0343",
+      "family": "period",
+      "method": "tfidf",
+      "all_evidence_rank": 3,
+      "top_3": [
+        "F",
+        "A",
+        "E"
+      ]
+    },
+    {
+      "claim_id": "213dc70844",
+      "family": "geography",
+      "method": "tfidf",
+      "all_evidence_rank": 1,
+      "top_3": [
+        "E",
+        "F",
+        "A"
+      ]
+    },
+    {
+      "claim_id": "29f0250813",
+      "family": "stock_flow",
+      "method": "tfidf",
+      "all_evidence_rank": 1,
+      "top_3": [
+        "G",
+        "H",
+        "B"
+      ]
+    },
+    {
+      "claim_id": "2c950bc284",
+      "family": "stock_flow",
+      "method": "tfidf",
+      "all_evidence_rank": 1,
+      "top_3": [
+        "G",
+        "E",
+        "A"
+      ]
+    },
+    {
+      "claim_id": "2d849339ff",
+      "family": "trend_unit",
+      "method": "tfidf",
+      "all_evidence_rank": 1,
+      "top_3": [
+        "A",
+        "F",
+        "E"
+      ]
+    },
+    {
+      "claim_id": "3ba8414caa",
+      "family": "principal_rule",
+      "method": "tfidf",
+      "all_evidence_rank": 1,
+      "top_3": [
+        "I",
+        "H",
+        "D"
+      ]
+    },
+    {
+      "claim_id": "4a737e9a45",
+      "family": "principal_rule",
+      "method": "tfidf",
+      "all_evidence_rank": 1,
+      "top_3": [
+        "I",
+        "H",
+        "K"
+      ]
+    },
+    {
+      "claim_id": "4b191d6a07",
+      "family": "composition",
+      "method": "tfidf",
+      "all_evidence_rank": 1,
+      "top_3": [
+        "B",
+        "K",
+        "A"
+      ]
+    },
+    {
+      "claim_id": "4bfc6719ad",
+      "family": "summary_statistic",
+      "method": "tfidf",
+      "all_evidence_rank": 1,
+      "top_3": [
+        "K",
+        "E",
+        "H"
+      ]
+    },
+    {
+      "claim_id": "724a28ef19",
+      "family": "trend_unit",
+      "method": "tfidf",
+      "all_evidence_rank": 1,
+      "top_3": [
+        "A",
+        "F",
+        "B"
+      ]
+    },
+    {
+      "claim_id": "80a991d104",
+      "family": "unique_people",
+      "method": "tfidf",
+      "all_evidence_rank": 1,
+      "top_3": [
+        "H",
+        "D",
+        "A"
+      ]
+    },
+    {
+      "claim_id": "95e2737e63",
+      "family": "summary_statistic",
+      "method": "tfidf",
+      "all_evidence_rank": 1,
+      "top_3": [
+        "K",
+        "H",
+        "B"
+      ]
+    },
+    {
+      "claim_id": "acd0b225af",
+      "family": "period",
+      "method": "tfidf",
+      "all_evidence_rank": 3,
+      "top_3": [
+        "F",
+        "A",
+        "E"
+      ]
+    },
+    {
+      "claim_id": "ae82bc7675",
+      "family": "cohort_denominator",
+      "method": "tfidf",
+      "all_evidence_rank": 2,
+      "top_3": [
+        "E",
+        "A",
+        "B"
+      ]
+    },
+    {
+      "claim_id": "bc9fa2bdbc",
+      "family": "offence_scope",
+      "method": "tfidf",
+      "all_evidence_rank": 1,
+      "top_3": [
+        "D",
+        "C",
+        "A"
+      ]
+    },
+    {
+      "claim_id": "c303a68690",
+      "family": "offence_scope",
+      "method": "tfidf",
+      "all_evidence_rank": 1,
+      "top_3": [
+        "D",
+        "E",
+        "G"
+      ]
+    },
+    {
+      "claim_id": "c496c874ed",
+      "family": "event_unit",
+      "method": "tfidf",
+      "all_evidence_rank": 1,
+      "top_3": [
+        "A",
+        "E",
+        "F"
+      ]
+    },
+    {
+      "claim_id": "c750a931ef",
+      "family": "cohort_denominator",
+      "method": "tfidf",
+      "all_evidence_rank": 5,
+      "top_3": [
+        "E",
+        "B",
+        "L"
+      ]
+    },
+    {
+      "claim_id": "ca2c45d8c4",
+      "family": "follow_up",
+      "method": "tfidf",
+      "all_evidence_rank": 1,
+      "top_3": [
+        "C",
+        "D",
+        "I"
+      ]
+    },
+    {
+      "claim_id": "cd703255c5",
+      "family": "composition",
+      "method": "tfidf",
+      "all_evidence_rank": 1,
+      "top_3": [
+        "B",
+        "L",
+        "C"
+      ]
+    },
+    {
+      "claim_id": "eb062cbfcc",
+      "family": "event_unit",
+      "method": "tfidf",
+      "all_evidence_rank": 1,
+      "top_3": [
+        "A",
+        "E",
+        "G"
+      ]
+    },
+    {
+      "claim_id": "0fb96bfda5",
+      "family": "follow_up",
+      "method": "tfidf_masked",
+      "all_evidence_rank": 8,
+      "top_3": [
+        "L",
+        "K",
+        "B"
+      ]
+    },
+    {
+      "claim_id": "11973bda78",
+      "family": "unique_people",
+      "method": "tfidf_masked",
+      "all_evidence_rank": 1,
+      "top_3": [
+        "H",
+        "L",
+        "B"
+      ]
+    },
+    {
+      "claim_id": "12843ef32c",
+      "family": "geography",
+      "method": "tfidf_masked",
+      "all_evidence_rank": 2,
+      "top_3": [
+        "F",
+        "E",
+        "L"
+      ]
+    },
+    {
+      "claim_id": "2006ef0343",
+      "family": "period",
+      "method": "tfidf_masked",
+      "all_evidence_rank": 3,
+      "top_3": [
+        "A",
+        "E",
+        "F"
+      ]
+    },
+    {
+      "claim_id": "213dc70844",
+      "family": "geography",
+      "method": "tfidf_masked",
+      "all_evidence_rank": 2,
+      "top_3": [
+        "F",
+        "E",
+        "A"
+      ]
+    },
+    {
+      "claim_id": "29f0250813",
+      "family": "stock_flow",
+      "method": "tfidf_masked",
+      "all_evidence_rank": 1,
+      "top_3": [
+        "G",
+        "H",
+        "J"
+      ]
+    },
+    {
+      "claim_id": "2c950bc284",
+      "family": "stock_flow",
+      "method": "tfidf_masked",
+      "all_evidence_rank": 7,
+      "top_3": [
+        "F",
+        "E",
+        "K"
+      ]
+    },
+    {
+      "claim_id": "2d849339ff",
+      "family": "trend_unit",
+      "method": "tfidf_masked",
+      "all_evidence_rank": 3,
+      "top_3": [
+        "F",
+        "E",
+        "A"
+      ]
+    },
+    {
+      "claim_id": "3ba8414caa",
+      "family": "principal_rule",
+      "method": "tfidf_masked",
+      "all_evidence_rank": 1,
+      "top_3": [
+        "I",
+        "D",
+        "H"
+      ]
+    },
+    {
+      "claim_id": "4a737e9a45",
+      "family": "principal_rule",
+      "method": "tfidf_masked",
+      "all_evidence_rank": 1,
+      "top_3": [
+        "I",
+        "H",
+        "E"
+      ]
+    },
+    {
+      "claim_id": "4b191d6a07",
+      "family": "composition",
+      "method": "tfidf_masked",
+      "all_evidence_rank": 1,
+      "top_3": [
+        "B",
+        "K",
+        "A"
+      ]
+    },
+    {
+      "claim_id": "4bfc6719ad",
+      "family": "summary_statistic",
+      "method": "tfidf_masked",
+      "all_evidence_rank": 1,
+      "top_3": [
+        "K",
+        "E",
+        "F"
+      ]
+    },
+    {
+      "claim_id": "724a28ef19",
+      "family": "trend_unit",
+      "method": "tfidf_masked",
+      "all_evidence_rank": 4,
+      "top_3": [
+        "F",
+        "B",
+        "E"
+      ]
+    },
+    {
+      "claim_id": "80a991d104",
+      "family": "unique_people",
+      "method": "tfidf_masked",
+      "all_evidence_rank": 1,
+      "top_3": [
+        "H",
+        "D",
+        "A"
+      ]
+    },
+    {
+      "claim_id": "95e2737e63",
+      "family": "summary_statistic",
+      "method": "tfidf_masked",
+      "all_evidence_rank": 1,
+      "top_3": [
+        "K",
+        "H",
+        "B"
+      ]
+    },
+    {
+      "claim_id": "acd0b225af",
+      "family": "period",
+      "method": "tfidf_masked",
+      "all_evidence_rank": 3,
+      "top_3": [
+        "A",
+        "E",
+        "F"
+      ]
+    },
+    {
+      "claim_id": "ae82bc7675",
+      "family": "cohort_denominator",
+      "method": "tfidf_masked",
+      "all_evidence_rank": 2,
+      "top_3": [
+        "E",
+        "A",
+        "B"
+      ]
+    },
+    {
+      "claim_id": "bc9fa2bdbc",
+      "family": "offence_scope",
+      "method": "tfidf_masked",
+      "all_evidence_rank": 1,
+      "top_3": [
+        "D",
+        "C",
+        "A"
+      ]
+    },
+    {
+      "claim_id": "c303a68690",
+      "family": "offence_scope",
+      "method": "tfidf_masked",
+      "all_evidence_rank": 1,
+      "top_3": [
+        "D",
+        "E",
+        "F"
+      ]
+    },
+    {
+      "claim_id": "c496c874ed",
+      "family": "event_unit",
+      "method": "tfidf_masked",
+      "all_evidence_rank": 1,
+      "top_3": [
+        "A",
+        "F",
+        "D"
+      ]
+    },
+    {
+      "claim_id": "c750a931ef",
+      "family": "cohort_denominator",
+      "method": "tfidf_masked",
+      "all_evidence_rank": 7,
+      "top_3": [
+        "E",
+        "B",
+        "L"
+      ]
+    },
+    {
+      "claim_id": "ca2c45d8c4",
+      "family": "follow_up",
+      "method": "tfidf_masked",
+      "all_evidence_rank": 1,
+      "top_3": [
+        "C",
+        "D",
+        "I"
+      ]
+    },
+    {
+      "claim_id": "cd703255c5",
+      "family": "composition",
+      "method": "tfidf_masked",
+      "all_evidence_rank": 1,
+      "top_3": [
+        "B",
+        "L",
+        "K"
+      ]
+    },
+    {
+      "claim_id": "eb062cbfcc",
+      "family": "event_unit",
+      "method": "tfidf_masked",
+      "all_evidence_rank": 1,
+      "top_3": [
+        "A",
+        "G",
+        "F"
+      ]
+    }
+  ]
+}
