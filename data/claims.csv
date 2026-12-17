@@ -1,0 +1,25 @@
+claim_id,family,claim
+0fb96bfda5,follow_up,"The final number of charges from the 3,867 arrests was 704."
+11973bda78,unique_people,A separate arrest for a different offence can add another entry for the same person.
+12843ef32c,geography,The reported result of 61 convictions among 69 persons tried is for England and Wales.
+2006ef0343,period,The 80 convictions from 83 completed trials are from the year ending June 2025.
+213dc70844,geography,The reported result of 61 convictions among 69 persons tried covers all of Great Britain.
+29f0250813,stock_flow,"There were 275 people in custody on 30 June 2026, including people on remand."
+2c950bc284,stock_flow,There were 275 new convictions over the year ending 30 June 2026.
+2d849339ff,trend_unit,"The 1,553% increase compares recorded arrest totals for the two years ending in June."
+3ba8414caa,principal_rule,"When someone is charged with multiple offences at the same time, every charge is counted."
+4a737e9a45,principal_rule,"When someone is charged with multiple offences at the same time, the most serious is counted."
+4b191d6a07,composition,"Without the proscription, exactly 237 arrests would have been made."
+4bfc6719ad,summary_statistic,The 238 historical reference is the arithmetic mean of annual arrest totals.
+724a28ef19,trend_unit,"The 1,553% increase compares the probability of a terrorist attack for the two years ending in June."
+80a991d104,unique_people,Arrest numbers are deduplicated so each person is counted only once across occasions.
+95e2737e63,summary_statistic,The 238 historical reference is a median of annual arrest totals.
+acd0b225af,period,The 80 convictions from 83 completed trials are from the year ending June 2026.
+ae82bc7675,cohort_denominator,"Dividing 61 convictions by 3,867 arrests gives the cohort's conviction rate."
+bc9fa2bdbc,offence_scope,All 704 people charged had a terrorism-related charge.
+c303a68690,offence_scope,The reported charge total of 704 includes charges for offences beyond the terrorism-related category.
+c496c874ed,event_unit,"Great Britain logged 3,867 terrorism-related arrests in the year ending June 2026."
+c750a931ef,cohort_denominator,"The 61 convictions belong to the trial-completion series. The 3,867 arrests belong to a separately defined series."
+ca2c45d8c4,follow_up,"At the data cutoff, 704 of the 3,867 arrests had resulted in a charge."
+cd703255c5,composition,The June 2026 release reports 237 arrests outside its highlighted support-linked subgroup.
+eb062cbfcc,event_unit,"Great Britain logged 3,867 terrorist attacks in the year ending June 2026."

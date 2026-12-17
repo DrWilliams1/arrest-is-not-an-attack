@@ -1,0 +1,25 @@
+claim_id,label,required_evidence
+0fb96bfda5,not_supported,C
+11973bda78,supported,H
+12843ef32c,supported,E
+2006ef0343,supported,E F
+213dc70844,not_supported,E
+29f0250813,supported,G
+2c950bc284,not_supported,G
+2d849339ff,supported,A
+3ba8414caa,not_supported,I
+4a737e9a45,supported,I
+4b191d6a07,not_supported,B
+4bfc6719ad,not_supported,K
+724a28ef19,not_supported,A
+80a991d104,not_supported,H
+95e2737e63,supported,K
+acd0b225af,not_supported,E F
+ae82bc7675,not_supported,A E
+bc9fa2bdbc,not_supported,D
+c303a68690,supported,D
+c496c874ed,supported,A
+c750a931ef,supported,A E
+ca2c45d8c4,supported,C
+cd703255c5,supported,B
+eb062cbfcc,not_supported,A
