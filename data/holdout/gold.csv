@@ -1,0 +1,9 @@
+claim_id,label,required_evidence
+09accc9355,not_supported,R1
+0e69de8dc4,not_supported,R2
+1dad7f2c63,not_supported,R1
+3f7d6c79c6,supported,R3
+42e6139c04,supported,R1
+ab3f8c6406,supported,R1
+b9f2d3a5ba,supported,R2
+d260476304,not_supported,R3

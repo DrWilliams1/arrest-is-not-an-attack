@@ -1,0 +1,9 @@
+claim_id,evidence_id,unit_population,geography,period,time_basis,numerator,denominator
+09accc9355,R1,persons tried,Great Britain,year ending Sep 2025,trial completion,68,72
+0e69de8dc4,R2,convicted persons only,Great Britain,30 Sep 2025,snapshot,254,
+1dad7f2c63,R1,persons arrested,England and Wales,year ending Sep 2025,trial completion,68,72
+3f7d6c79c6,R3,persons released,Great Britain,year ending Jun 2025,release flow,41,
+42e6139c04,R1,persons tried,England and Wales,year ending Sep 2025,trial completion,68,72
+ab3f8c6406,R1,persons tried,England and Wales,year ending Sep 2025,trial completion,68,72
+b9f2d3a5ba,R2,persons in custody including remand,Great Britain,30 Sep 2025,snapshot,254,
+d260476304,R3,persons released,Great Britain,year ending Sep 2025,release flow,41,

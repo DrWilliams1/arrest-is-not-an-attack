@@ -1,0 +1,4 @@
+evidence_id,unit_population,geography,period,time_basis,numerator,denominator
+R1,persons tried,England and Wales,year ending Sep 2025,trial completion,68,72
+R2,persons in custody including remand,Great Britain,30 Sep 2025,snapshot,254,
+R3,persons released,Great Britain,year ending Jun 2025,release flow,41,

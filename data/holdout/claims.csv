@@ -1,0 +1,9 @@
+claim_id,family,claim
+09accc9355,court_geography,"Of those tried in Great Britain for terrorism-related offences in proceedings completed in the year to September 2025, 68 of 72 were convicted."
+0e69de8dc4,custody_scope,The Great Britain count of 254 in custody on 30 September 2025 includes only people already convicted.
+1dad7f2c63,court_denominator,"For proceedings completed in England and Wales in the year to September 2025, 68 convictions out of 72 people arrested is an arrest-cohort proportion."
+3f7d6c79c6,release_window,The reported 41 releases in Great Britain refer to the year ending June 2025.
+42e6139c04,court_geography,"Of those tried in England and Wales for terrorism-related offences in proceedings completed in the year to September 2025, 68 of 72 were convicted."
+ab3f8c6406,court_denominator,"For proceedings completed in England and Wales in the year to September 2025, 68 convictions out of 72 people tried is a trial-cohort proportion."
+b9f2d3a5ba,custody_scope,The Great Britain count of 254 in custody on 30 September 2025 includes people on remand.
+d260476304,release_window,The reported 41 releases in Great Britain refer to the year ending September 2025.
