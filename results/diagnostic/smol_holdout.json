@@ -1,0 +1,104 @@
+{
+  "checklist=False,reversed=False": {
+    "correct": 4,
+    "abstained": 0,
+    "false_clear": 0,
+    "missed_support": 4,
+    "unavailable_citation": 0,
+    "exact_citations": 0,
+    "supported_correct": 0,
+    "paired_correct": 0,
+    "n": 8,
+    "invalid": 0,
+    "verdicts": {
+      "not_supported": 8
+    },
+    "by_claim": {
+      "0e69de8dc4": "not_supported",
+      "b9f2d3a5ba": "not_supported",
+      "09accc9355": "not_supported",
+      "ab3f8c6406": "not_supported",
+      "42e6139c04": "not_supported",
+      "1dad7f2c63": "not_supported",
+      "d260476304": "not_supported",
+      "3f7d6c79c6": "not_supported"
+    }
+  },
+  "checklist=False,reversed=True": {
+    "correct": 4,
+    "abstained": 0,
+    "false_clear": 0,
+    "missed_support": 4,
+    "unavailable_citation": 1,
+    "exact_citations": 0,
+    "supported_correct": 0,
+    "paired_correct": 0,
+    "n": 8,
+    "invalid": 0,
+    "verdicts": {
+      "not_supported": 8
+    },
+    "by_claim": {
+      "3f7d6c79c6": "not_supported",
+      "ab3f8c6406": "not_supported",
+      "42e6139c04": "not_supported",
+      "b9f2d3a5ba": "not_supported",
+      "d260476304": "not_supported",
+      "1dad7f2c63": "not_supported",
+      "09accc9355": "not_supported",
+      "0e69de8dc4": "not_supported"
+    }
+  },
+  "checklist=True,reversed=False": {
+    "correct": 3,
+    "abstained": 0,
+    "false_clear": 1,
+    "missed_support": 4,
+    "unavailable_citation": 1,
+    "exact_citations": 0,
+    "supported_correct": 0,
+    "paired_correct": 0,
+    "n": 8,
+    "invalid": 0,
+    "verdicts": {
+      "not_supported": 7,
+      "supported": 1
+    },
+    "by_claim": {
+      "b9f2d3a5ba": "not_supported",
+      "3f7d6c79c6": "not_supported",
+      "0e69de8dc4": "not_supported",
+      "d260476304": "not_supported",
+      "09accc9355": "supported",
+      "ab3f8c6406": "not_supported",
+      "1dad7f2c63": "not_supported",
+      "42e6139c04": "not_supported"
+    }
+  },
+  "checklist=True,reversed=True": {
+    "correct": 3,
+    "abstained": 0,
+    "false_clear": 1,
+    "missed_support": 4,
+    "unavailable_citation": 1,
+    "exact_citations": 0,
+    "supported_correct": 0,
+    "paired_correct": 0,
+    "n": 8,
+    "invalid": 0,
+    "verdicts": {
+      "not_supported": 7,
+      "supported": 1
+    },
+    "by_claim": {
+      "42e6139c04": "not_supported",
+      "0e69de8dc4": "not_supported",
+      "09accc9355": "supported",
+      "3f7d6c79c6": "not_supported",
+      "1dad7f2c63": "not_supported",
+      "b9f2d3a5ba": "not_supported",
+      "ab3f8c6406": "not_supported",
+      "d260476304": "not_supported"
+    }
+  }
+}

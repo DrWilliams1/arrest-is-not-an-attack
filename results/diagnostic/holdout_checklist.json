@@ -1,0 +1,46 @@
+{
+  "correct": 8,
+  "n": 8,
+  "rows": {
+    "09accc9355": {
+      "verdict": "not_supported",
+      "mismatched_fields": [
+        "geography"
+      ]
+    },
+    "0e69de8dc4": {
+      "verdict": "not_supported",
+      "mismatched_fields": [
+        "unit_population"
+      ]
+    },
+    "1dad7f2c63": {
+      "verdict": "not_supported",
+      "mismatched_fields": [
+        "unit_population"
+      ]
+    },
+    "3f7d6c79c6": {
+      "verdict": "supported",
+      "mismatched_fields": []
+    },
+    "42e6139c04": {
+      "verdict": "supported",
+      "mismatched_fields": []
+    },
+    "ab3f8c6406": {
+      "verdict": "supported",
+      "mismatched_fields": []
+    },
+    "b9f2d3a5ba": {
+      "verdict": "supported",
+      "mismatched_fields": []
+    },
+    "d260476304": {
+      "verdict": "not_supported",
+      "mismatched_fields": [
+        "period"
+      ]
+    }
+  }
+}
